@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-environment-event-ledger) | [README](https://github.com/simoouahbiGHALINOA/eco-environment-event-ledger#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-environment-event-ledger/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌍 Environment Event Ledger
+
+**About 🍃:** ECO-SYS Environment project focused on event history 📜 tracking, maintained in a dedicated repository.
+
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-environment-event-ledger/](https://simoouahbighalinoa.github.io/eco-environment-event-ledger/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥜
+
+🐳 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
